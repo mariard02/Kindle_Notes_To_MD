@@ -1,0 +1,17 @@
+[project]
+name = "kindle_notes_to_md"
+version = "1.0.0"
+description = "Convert Kindle highlights into Markdown files"
+readme = "README.md"
+requires-python = ">=3.12"
+
+authors = [
+    { name = "María Rodríguez Domínguez" }
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["kindle_notes_to_md"]
+
+[project.scripts]
+kindle-notes-to-md = "kindle_notes_to_md.main:run_app"
