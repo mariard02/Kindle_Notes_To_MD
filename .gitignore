@@ -6,6 +6,7 @@
 /devenv.yaml
 /.direnv/
 /.envrc
+/kindle_notes_to_md.egg-info
 
 # Jupyter notebooks
 *.ipynb
@@ -13,6 +14,8 @@
 # text files
 *.txt
 *.md
+
+!README.md
 
 # macOS system file
 .DS_Store
